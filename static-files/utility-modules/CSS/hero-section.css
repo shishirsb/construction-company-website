@@ -1,0 +1,59 @@
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  /* border: 1px solid black; */
+  padding: 20px;
+  color: white;
+  height: 500px;
+  padding-top: 70px;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  /* text-align: center; */
+}
+
+.link-in-hero-section {
+  border-radius: 35px;
+  color: white;
+  background-color: rgb(76, 76, 106);
+  padding: 10px 20px;
+  margin: 5px;
+  display: inline-block;
+  width: 100px;
+  text-align: center;
+  border: 1px solid rgb(255, 255, 255);
+  transition: transform 0.2s;
+  font-weight: 600;
+}
+
+.link-to-products-in-hero-section {
+  border-radius: 35px;
+  color: white;
+  background-color: rgb(76, 76, 106);
+  padding: 10px 20px;
+  margin: 5px;
+  display: inline-block;
+  width: 100px;
+  text-align: center;
+  border: 1px solid rgb(255, 255, 255);
+  transition: transform 0.2s;
+  font-weight: 600;
+}
+
+.link-in-hero-section:hover {
+  transform: scale(1.05);
+  color: rgb(246, 232, 242);
+}
+
+.heading-in-hero-section {
+  text-align: center;
+  vertical-align: middle;
+  font-size: 70px;
+  font-weight: 300;
+}
+
+.description-in-hero-section {
+  width: 500px;
+  text-align: justify;
+  font-size: 20px;
+}

@@ -1,0 +1,18 @@
+.main-contact-button-in-main-header {
+  border-radius: 35px;
+  color: rgb(76, 75, 75);
+  background-color: rgb(235, 238, 242);
+  padding: 10px 20px;
+  margin: 5px 25px 5px 5px;
+  border: 0.5px solid rgb(117, 116, 116);
+  transition: transform 0.2s;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  z-index: 999;
+}
+
+.main-contact-button-in-main-header:hover {
+  transform: scale(1.05);
+  color: rgb(76, 75, 75);
+}

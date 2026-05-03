@@ -1,0 +1,39 @@
+.socials-and-logo-in-contents-in-footer-in-body {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.logo-in-socials-and-logo-in-contents-in-footer-in-body {
+  /* height: 80px; */
+  padding: 50px;
+  background-image: url("../../images/main-logo/main-logo.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.contents-in-footer-in-body {
+  color: white;
+  padding-left: 30px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.social-links-footer-in-body {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-links-in-contents-in-footer-in-body {
+  margin-left: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 200px;
+  padding-right: 200px;
+  padding-bottom: 200px;
+}

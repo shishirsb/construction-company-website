@@ -1,0 +1,45 @@
+.banner-in-footer-in-body {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  /* justify-content: space-around; */
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  /* font-family: "Sekuya", system-ui;
+  font-weight: 400;
+  font-style: normal; */
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  animation-duration: 40s;
+  animation-name: infinite-scroll;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  width: max-content;
+}
+
+.word-in-banner-in-footer-in-body {
+  padding: 20px;
+}
+
+.divider-in-banner-in-footer-in-body {
+  border-radius: 50%;
+  /* background-color: white; */
+  /* padding: 15px; */
+  width: 40px;
+  height: 40px;
+  background-image: url("/static-files/utility-modules/images/separator-infinite-scroll/separator-infinite-scroll.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Define animation  */
+@keyframes infinite-scroll {
+  from {
+    transform: translatex(0);
+  }
+  to {
+    transform: translatex(-50%);
+  }
+}

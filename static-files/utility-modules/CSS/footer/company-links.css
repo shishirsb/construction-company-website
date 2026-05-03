@@ -1,0 +1,6 @@
+.links-in-company-links-in-contents-in-footer-in-body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* margin-left: auto; */
+}

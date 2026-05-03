@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 350;
+  font-style: normal;
+}
+
+/* * {
+  border: 1px solid red;
+} */
+
+html {
+  scroll-behavior: smooth;
+}

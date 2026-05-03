@@ -1,0 +1,31 @@
+.showcase-services {
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: row;
+  clear: both;
+}
+
+.image-in-showcase-services {
+  /* float: right; */
+  width: 60vw;
+  height: 470px;
+  margin-left: 40px;
+  border-radius: 20px;
+  margin-top: 30px;
+}
+
+.article-in-showcase-services {
+  height: max-content;
+  position: sticky;
+  top: 50px;
+  padding: 0 30px 0 30px;
+  line-height: 1.5;
+}
+
+.title-in-showcase-services {
+  font-weight: 400;
+}
+
+.description-in-news-content-in-news {
+  padding: 10px 10px 10px 0px;
+}

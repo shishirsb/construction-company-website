@@ -1,0 +1,5 @@
+.links-in-legal-links-in-contents-in-footer-in-body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

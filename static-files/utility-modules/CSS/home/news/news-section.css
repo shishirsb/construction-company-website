@@ -1,0 +1,17 @@
+.news-content-in-news {
+}
+
+.header-in-news {
+  padding: 10px 20px;
+}
+
+.video-in-news-content-in-news {
+  float: left;
+  margin: 10px 10px 10px 0px;
+}
+
+.news {
+  clear: both;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}

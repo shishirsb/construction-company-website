@@ -1,0 +1,41 @@
+.main-navigation-bar {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: center;
+  /* padding: 5px; */
+  padding-top: 10px;
+  margin: 0 auto 0 40px;
+  color: white;
+}
+
+/* .submenu {
+  display: none;
+} */
+
+/* .nav-item:hover .submenu {
+  display: block;
+} */
+
+/* .nav-item {
+  position: relative;
+} */
+
+/* .submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  padding: 10px;
+} */
+
+.main-navigation-bar a {
+  text-decoration: none;
+}
+
+.nav-main-item {
+  padding-bottom: 10px;
+}
+
+.nav-main-item:hover {
+  color: rgb(248, 220, 234);
+}

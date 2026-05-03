@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <!-- JS -->
+    <script
+      src="/static-files/utility-modules/JS/home_main.mjs"
+      type="module"
+      defer
+    ></script>
+
+    <script src="/static-files/home/home.js" type="module" defer></script>
+
+    <script
+      src="/static-files/utility-modules/JS/contact-card.mjs"
+      type="module"
+      defer
+    ></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+
+    <!-- ------------------------  -->
+    <!-- Font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Michroma&family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sekuya&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS  -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- -------- -->
+
+    <!-- CSS -->
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/main-logo.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/main-header.css"
+    />
+
+    <link rel="stylesheet" href="/static-files/utility-modules/CSS/body.css" />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/main-navigation-bar.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/main-contact-button.css"
+    />
+
+    <!-- <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/hero-section.css"
+    /> -->
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/showcase-services.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/main-search-box.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/contact-card.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/footer/banner-in-footer.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/footer/footer.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/footer/main-contents-footer.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/footer/store-links.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/footer/legal-links.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/footer/company-links.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/home/carousel/carousel.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/home/testimonials/testimonials.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/home/projects/projects-section.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="/static-files/utility-modules/CSS/home/news/news-section.css"
+    />
+
+    <link rel="stylesheet" href="/static-files/home/home.css" />
+    <!-- ------  -->
+  </head>
+  <body>
+    <!-- <p>Hello world (From HTML)</p> -->
+    <!-- <p class="from-database"></p> -->
+
+    <!-- Header section in home page. The header section would typically contain a logo, navigation bar, 
+     search bar and user account icon with sign-in/sign-out button.  -->
+    <!-- Main Header -->
+    <!-- <div class="background-image-for-header-and-hero-section"> -->
+    <header class="main-header">
+      <!-- Logo  -->
+      <section class="company-symbol-in-main-header">
+        <!-- Logo  -->
+        <a href="/" class="main-logo-hyperlink">
+          <img
+            src="/static-files/utility-modules/images/main-logo/main-logo.png"
+            alt="main-logo-name"
+            class="main-logo-image"
+          />
+        </a>
+        <!-- Company name  -->
+        <a href="/" class="main-logo-hyperlink">
+          <span class="company-name-in-main-header">Tagline</span></a
+        >
+      </section>
+
+      <!-- Main Navigation bar -->
+      <nav class="main-navigation-bar">
+        <a class="nav-main-item" href="/" id="home-page">Home</a>
+        <a class="nav-main-item" href="/static-files/projects/projects.html"
+          >Projects</a
+        >
+
+        <a
+          class="nav-main-item"
+          href="/static-files/news/news.html"
+          id="news-page"
+          >News</a
+        >
+        <!-- <div class="nav-item">
+            <a class="nav-main-item" href="http://">Our Services</a> -->
+        <!-- <div class="submenu">
+              <a class="nav-main-item" href="http://">Marketing</a>
+              <a class="nav-main-item" href="http://">Graphics</a>
+              <a class="nav-main-item" href="http://">Consultancy</a>
+            </div> -->
+        <!-- </div> -->
+
+        <!-- <div class="nav-item"> -->
+        <!-- <a class="nav-main-item" href="/static-files/store/store.html">Store</a> -->
+        <!-- <div class="submenu">
+              <a class="nav-main-item" href="http://">Electronics</a>
+              <a class="nav-main-item" href="http://">Housing</a>
+              <a class="nav-main-item" href="http://">Decoratives</a>
+            </div> -->
+        <!-- </div> -->
+      </nav>
+
+      <!-- Search box  -->
+      <!-- <form action="" class="main-search-box-form">
+        <input
+          type="text"
+          name="main-search-text"
+          id="main-search-text"
+          class="main-search-box"
+          placeholder="Search"
+        />
+        <section class="search-recommendations-box hidden"></section>
+      </form>
+      <span class="recommendation-item-in-search-recommendations-box hidden"
+        >Product 1</span
+      > -->
+
+      <!-- Cart symbol -->
+      <!-- <svg
+          class="w-6 h-6 text-gray-800 dark:text-white cart-symbol-in-main-header"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          width="40"
+          height="40"
+          fill="none"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M5 4h1.5L9 16m0 0h8m-8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-8.5-3h9.25L19 7H7.312"
+          />
+        </svg> -->
+
+      <!-- Contact button  -->
+      <div class="main-contact-button-in-main-header">Contact</div>
+    </header>
+
+    <!-- Hero section  -->
+    <section class="hero-section">
+      <div class="carousel">
+        <section class="slide active">
+          <img
+            src="/static-files/utility-modules/images/carousel/home/suzhou-1.jpg"
+            alt="image"
+          />
+          <!-- Hero section heading  -->
+          <article class="content">
+            <h1 class="heading-in-hero-section">Suzhou Cultural Heritage</h1>
+
+            <!-- Hero section description  -->
+            <p class="description-in-hero-section">
+              World unesco heritage sites like Suzhou preserves cultural
+              heritage and bring diverse cultures together.
+            </p>
+
+            <!-- Link to services -->
+            <a href="#our-services">
+              <div class="link-in-hero-section">Our Services</div>
+            </a>
+          </article>
+        </section>
+        <!-- ----------  -->
+        <section class="slide">
+          <img
+            src="/static-files/utility-modules/images/carousel/home/innovative-teaching-2.jpg"
+            alt=""
+          />
+          <!-- Hero section heading  -->
+          <article class="content">
+            <h1 class="heading-in-hero-section">
+              Mentorship & Innovative Teaching
+            </h1>
+
+            <!-- Hero section description  -->
+            <p class="description-in-hero-section">
+              Guidance-driven learning and forward-thinking training programs
+              that empower teams with practical skills, industry expertise, and
+              innovative solutions for construction excellence.
+            </p>
+
+            <!-- Link to services -->
+            <a href="#our-services">
+              <div class="link-in-hero-section">Our Services</div>
+            </a>
+          </article>
+        </section>
+        <!-- -----------  -->
+        <section class="slide">
+          <img
+            src="/static-files/utility-modules/images/carousel/home/volunteering-1.jpg"
+            alt=""
+          />
+          <!-- Hero section heading  -->
+          <article class="content">
+            <h1 class="heading-in-hero-section">Giving Back To Society</h1>
+
+            <!-- Hero section description  -->
+            <p class="description-in-hero-section">
+              Committed to creating a positive impact through community
+              development, social responsibility initiatives, and sustainable
+              efforts that support people, families, and future generations.
+            </p>
+
+            <!-- Link to services -->
+            <a href="#our-services">
+              <div class="link-in-hero-section">Our Services</div>
+            </a>
+          </article>
+        </section>
+      </div>
+    </section>
+    <!-- </div> -->
+
+    <section class="projects">
+      <header class="header-in-projects">
+        <!-- Projects  -->
+        <h2 class="title-in-projects">Nile Home Tour</h2>
+      </header>
+      <article class="article-in-projects">
+        <p>
+          Heather Faland is one of our talented Interior Designers at Lennar who
+          designs and styles model homes across our West Coast communities. We
+          recently interviewed her to gain insight on a model home she completed
+          for our Residence Four model home at Overlook at Emerald Ridge, a
+          master-planned community of new single-family homes that are now
+          selling in California’s Jurupa Valley.
+        </p>
+        <p class="description">
+          To call or schedule a home tour or for more info: call/text
+          561.544.6780
+        </p>
+      </article>
+
+      <div class="video-in-projects">
+        <video
+          class="sequence-video active"
+          muted
+          poster=""
+          preload="auto"
+          playsinline
+        >
+          <source
+            src="/static-files/utility-modules/videos/home/projects/video-seq-3.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <!-- ----  -->
+        <video
+          class="sequence-video"
+          muted
+          poster=""
+          preload="auto"
+          playsinline
+        >
+          <source
+            src="/static-files/utility-modules/videos/home/projects/video-seq-4.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <!-- ----  -->
+        <!-- ----  -->
+        <video
+          class="sequence-video"
+          muted
+          poster=""
+          preload="auto"
+          playsinline
+        >
+          <source
+            src="/static-files/utility-modules/videos/home/projects/video-seq-5.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <!-- ----  -->
+      </div>
+    </section>
+
+    <!-- ---------  -->
+    <section class="news">
+      <!-- News  -->
+      <header class="header-in-news">
+        <h2 class="title-in-news">
+          Why the U.A.E. Is Building a $5B Casino in the Gambling-Free Gulf |
+          WSJ Breaking Ground
+        </h2>
+      </header>
+      <article class="news-content-in-news">
+        <iframe
+          class="video-in-news-content-in-news"
+          width="725"
+          height="408"
+          src="https://www.youtube.com/embed/W2FM1vmXdd8"
+          title="Why the U.A.E. Is Building a $5B Casino in the Gambling-Free Gulf | WSJ Breaking Ground"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <p class="description-in-news-content-in-news">
+          Las Vegas giant Wynn Resorts is building a $5 billion resort that will
+          be the U.A.E.'s first casino. The project is rising on Al Marjan
+          Island, a man-made archipelago in the northernmost emirate, Ras Al
+          Khaimah. Some experts question the project’s long-term prospects and
+          wonder whether competition from tourism powerhouses like Dubai and Abu
+          Dhabi could hurt this new casino. <br />
+          <br />
+
+          Breaking Ground Breaking Ground digs into megaprojects around the
+          world, uncovering what these developments might mean for the
+          surrounding region and the ultimate costs.
+        </p>
+      </article>
+    </section>
+    <!-- --------  -->
+    <section class="news">
+      <!-- News  -->
+      <header class="header-in-news">
+        <h2 class="title-in-news">
+          Indonesia’s $33B Capital Relocation Plan Is Imploding | WSJ Breaking
+          Ground
+        </h2>
+      </header>
+      <article class="news-content-in-news">
+        <iframe
+          class="video-in-news-content-in-news"
+          width="725"
+          height="408"
+          src="https://www.youtube.com/embed/fWENuDSu05Q"
+          title="Indonesia’s $33B Capital Relocation Plan Is Imploding | WSJ Breaking Ground"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <p class="description-in-news-content-in-news">
+          Jakarta is the fastest sinking city in the world, and the Indonesian
+          government is moving its capital 800 miles away from the island of
+          Java. Nusantara is set to open next month but with investors pulling
+          out, project heads resigning and little complete, the city’s fate
+          remains uncertain. WSJ explores how the promised capital risks
+          squandering Indonesia’s funds and damaging the country’s reputation.
+          <br />
+          <br />
+
+          Breaking Ground Breaking Ground digs into megaprojects around the
+          world, uncovering what these developments might mean for the
+          surrounding region and the ultimate costs.
+        </p>
+      </article>
+    </section>
+
+    <!-- -----------  -->
+
+    <section class="testimonials">
+      <!-- Testimonial card  -->
+      <div class="testimonial-card">
+        <img
+          src="/static-files/utility-modules/images/home/testimonials/testimonial-1.jpg"
+          alt=""
+        />
+        <span class="quote-in-testimonial-card"
+          >"Working with this team transformed our project—professional,
+          reliable, and committed to excellence from start to finish."</span
+        >
+      </div>
+      <!-- ---  -->
+      <!-- Testimonial card  -->
+      <div class="testimonial-card">
+        <img
+          src="/static-files/utility-modules/images/home/testimonials/testimonial-2.jpg"
+          alt=""
+        />
+        <span class="quote-in-testimonial-card"
+          >"Working with this team transformed our project—professional,
+          reliable, and committed to excellence from start to finish."</span
+        >
+      </div>
+      <!-- ----  -->
+      <!-- Testimonial card  -->
+      <div class="testimonial-card">
+        <img
+          src="/static-files/utility-modules/images/home/testimonials/testimonial-3.jpg"
+          alt=""
+        />
+        <span class="quote-in-testimonial-card"
+          >"Working with this team transformed our project—professional,
+          reliable, and committed to excellence from start to finish."</span
+        >
+      </div>
+      <!-- ----  -->
+    </section>
+
+    <!-- ---------  -->
+    <footer class="footer-in-body">
+      <!-- Banner inside the footer section -->
+      <section class="banner-in-footer-in-body">
+        <span class="word-in-banner-in-footer-in-body">LOVE</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">HARMONY</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">PEACE</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">BEAUTY</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">CLEAN</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">NATURAL</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">BALANCE</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <!-- --- Duplicate ---  -->
+        <span class="word-in-banner-in-footer-in-body">LOVE</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">HARMONY</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">PEACE</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">BEAUTY</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">CLEAN</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">NATURAL</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+        <span class="word-in-banner-in-footer-in-body">BALANCE</span>
+        <div class="divider-in-banner-in-footer-in-body"></div>
+      </section>
+      <!-- ----  -->
+      <!-- Main contents inside the footer  -->
+      <section class="contents-in-footer-in-body">
+        <article class="socials-and-logo-in-contents-in-footer-in-body">
+          <div
+            class="logo-in-socials-and-logo-in-contents-in-footer-in-body"
+          ></div>
+          <section class="social-links-footer-in-body">
+            <div class="instagram-icon-in-social-links-footer-in-body">
+              <svg
+                class="w-6 h-6 text-gray-800 dark:text-white"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                fill="none"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  d="M3 8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8Zm5-3a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8Zm7.597 2.214a1 1 0 0 1 1-1h.01a1 1 0 1 1 0 2h-.01a1 1 0 0 1-1-1ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm-5 3a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </div>
+            <div class="x-icon-in-social-links-footer-in-body">
+              <svg
+                class="w-6 h-6 text-gray-800 dark:text-white"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"
+                />
+              </svg>
+            </div>
+            <div class="facebook-icon-in-social-links-footer-in-body">
+              <svg
+                class="w-6 h-6 text-gray-800 dark:text-white"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </div>
+          </section>
+        </article>
+
+        <div class="footer-links-in-contents-in-footer-in-body">
+          <!-- ----  -->
+          <article class="company-links-in-contents-in-footer-in-body">
+            <h3 class="title-in-company-links-in-contents-in-footer-in-body">
+              COMPANY
+            </h3>
+            <section
+              class="links-in-company-links-in-contents-in-footer-in-body"
+            >
+              <a href="" class="">Contact Us</a>
+            </section>
+          </article>
+
+          <!-- -----  -->
+          <article class="legal-links-in-contents-in-footer-in-body">
+            <h3 class="title-in-legal-links-in-contents-in-footer-in-body">
+              LEGAL
+            </h3>
+            <section class="links-in-legal-links-in-contents-in-footer-in-body">
+              <a
+                href=""
+                class="cookie-policy-link-in-links-in-legal-links-in-contents-in-footer-in-body"
+                >Cookie Policy</a
+              >
+              <a
+                href=""
+                class="cookie-policy-link-in-links-in-legal-links-in-contents-in-footer-in-body"
+                >Privacy Policy</a
+              >
+              <a
+                href=""
+                class="cookie-policy-link-in-links-in-legal-links-in-contents-in-footer-in-body"
+                >Store Policies</a
+              >
+              <a
+                href=""
+                class="cookie-policy-link-in-links-in-legal-links-in-contents-in-footer-in-body"
+                >Terms of service</a
+              >
+            </section>
+          </article>
+        </div>
+      </section>
+    </footer>
+  </body>
+</html>

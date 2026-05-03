@@ -1,0 +1,41 @@
+/* .from-database {
+  color: green;
+} */
+
+.company-symbol-in-main-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 0 15px;
+}
+
+.background-image-for-header-and-hero-section {
+  background-image:
+    linear-gradient(rgba(77, 76, 76, 0.4), rgba(77, 76, 76, 0.4)),
+    url("../utility-modules/images/hero/hero-bg.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: 0.85;
+}
+
+.hidden {
+  display: none;
+}
+
+.selected {
+  background-color: rgb(161, 165, 168);
+}
+
+.open {
+  max-height: 400px;
+  opacity: 1;
+  overflow-y: auto;
+  pointer-events: auto;
+}
+
+.show {
+  transform: translateY(0);
+  visibility: visible;
+  opacity: 1;
+}

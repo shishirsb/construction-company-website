@@ -1,0 +1,24 @@
+<template class="contact-card hidden">
+    <h2 class="title-in-contact-card">Send us Message</h1>
+    <form action="">
+        <label for="first-name">First name: </label>
+        <input type="text" name="first-name" id="first-name" class="first-name-input-box" required>
+
+        <label for="last-name">Last name: </label>
+        <input type="text" name="last-name" id="last-name" class="last-name-input-box" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" pattern=".+@example\.com" size="30" class="email-input-box" required />
+
+        <label for="subject">Subject: </label>
+        <input type="text" name="subject" id="subject" class="subject-input-box" required>
+
+        <label for="comments">Comments:</label>          
+        <textarea id="comments" name="comments" rows="5" cols="33">
+        Your comment ...
+        </textarea>
+
+        <button class="submit-button">Submit</button>
+    </form>
+
+</template>

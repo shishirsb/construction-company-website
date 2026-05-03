@@ -1,0 +1,48 @@
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid black;
+  position: fixed;
+  top: 50px;
+  right: 100px;
+  background-color: white;
+  font-size: medium;
+  overflow-y: auto;
+  height: 90vh;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(45px);
+  transition:
+    visibility 0.5s,
+    opacity 0.5s,
+    transform 0.5s;
+  z-index: 4;
+}
+
+.contact-card input,
+textarea {
+  padding: 10px 15px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.header-in-contact-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+}
+
+.close-button-in-contact-card {
+  margin-left: auto;
+  padding: 5px 10px;
+  border: 1px solid black;
+  cursor: pointer;
+}
