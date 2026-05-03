@@ -1,2 +1,6 @@
 sql_scripts.sqbpro,
-sql_scripts.sql
+sql_scripts.sql,
+node_modules,
+db.db,
+db.db-shm,
+db.db-wal,

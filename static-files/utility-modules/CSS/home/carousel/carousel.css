@@ -63,8 +63,10 @@
   background-color: rgb(76, 76, 106);
   padding: 10px 20px;
   margin: 5px;
-  display: inline-block;
-  width: 100px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 200px;
   text-align: center;
   border: 1px solid rgb(255, 255, 255);
   transition: transform 0.2s;
